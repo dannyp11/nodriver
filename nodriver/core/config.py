@@ -22,7 +22,7 @@ __all__ = [
 logger = logging.getLogger(__name__)
 is_posix = sys.platform.startswith(("darwin", "cygwin", "linux", "linux2"))
 
-PathLike = TypeVar("PathLike", bound=str | pathlib.Path)
+PathLike = TypeVar("PathLike", bound=Union[str, pathlib.Path])
 AUTO = None
 
 

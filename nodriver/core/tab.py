@@ -598,7 +598,7 @@ class Tab(Connection):
     #     )
     #     return await self.evaluate(js_impl, return_by_value=False)
 
-    # async def find_element_by_regex(self, regex: str | re.Pattern):
+    # async def find_element_by_regex(self, regex: Union[str, re.Pattern]):
     #     if isinstance(regex, str):
     #         regex = re.compile(regex)
     #
